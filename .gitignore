@@ -1,0 +1,25 @@
+dataset/audio/.DS_Store
+
+# Audio files
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.ogg
+*.flac
+*.wma
+*.aiff
+*.au
+
+# Audio directories
+dataset/audio/
+audio/
+sounds/
+recordings/
+
+# Specific audio file patterns
+R*.wav
+r*.wav
+audio_*.wav
+sample_*.wav
+recording_*.wav
