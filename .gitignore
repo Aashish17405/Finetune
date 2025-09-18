@@ -9,6 +9,7 @@ dataset/audio/.DS_Store
 *.flac
 *.wma
 *.aiff
+.env
 *.au
 
 # Audio directories
